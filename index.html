@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+
+<html lang="en">    
+
+<head>
+    <meta charset = "UTF-8">
+    <title>Yellowstone Wolves</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1 id="title">The Story of the Yellowstone Wolves</h1>
+    <section id="timeline"> 
+        <h2>A Park Without Wolves</h2>
+        <input type="range" id="yearSlider" min="1920" max="2020" value="1960">
+        <p> Year: <span id="yearOut">1960</span></p>
+
+        <div class="barRow">
+            <span class="label">Elk</span>
+            <div class="track"><div id="elkBar" class="bar"></div></div>
+            <span id="elkNum">0</span>
+        </div>
+
+        <div class="barRow">
+            <span class="label">Wolves</span>
+            <div class="track"><div id="wolfBar" class="bar"></div></div>
+            <span id="wolfNum">0</span>
+        </div>
+
+        <p id="caption"></p>
+
+    </section>
+
+    <section id="foodweb">
+        <h2>The Ripple Effect</h2>
+        <button id="toggleBtn">Wolves: off</button>
+
+        <div id="web">
+            <div class="node">Wolves return</div>
+            <div class="node">Elk avoid open valleys</div>
+            <div class="node">Willows regrow</div>
+            <div class="node">Beavers return</div>
+            <div class="node">Songbirds nest</div>
+            <div class="node">Scavengers feed</div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

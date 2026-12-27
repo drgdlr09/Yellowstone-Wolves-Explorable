@@ -6,12 +6,19 @@
     <meta charset = "UTF-8">
     <title>Yellowstone Wolves</title>
     <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap" rel="stylesheet">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
 </head>
 
 <body>
     <h1 id="title">The Story of the Yellowstone Wolves</h1>
+    <p class="intro">
+        In 1995, a truck carrying 14 gray wolves from Canada rolled into Yellowstone. What happened next changed the entire ecosystem. In the early 1900s, the entire wolf population of Yellowstone was wiped out by hunting, leaving no wolves in the park for nearly 70 years. As a result, elk populations skyrocketed, causing a chain reaction that impacted both plants and other animals in the park. In this explorable, you'll learn about the impact of the wolves in Yellowstone by dragging, clicking, and simulating your way through their story.
+    </p>
+
     <section id="timeline"> 
         <h2>A Park Without Wolves</h2>
+        <p>Drag the slider to explore the history of Yellowstone and its wolf and elk populations.</p>
         <input type="range" id="yearSlider" min="1920" max="2020" value="1960">
         <p> Year: <span id="yearOut">1960</span></p>
 
@@ -28,11 +35,15 @@
         </div>
 
         <p id="caption"></p>
-
+    <div class="explain hidden" id="timelineExplain">
+        <h3>What's happening?</h3>
+        <p>In the early 1900s, hunters drove out Yellowstone's wolves from the park. Without wolves, elk had few predators, so their numbers grew. The elk ate young willows and aspens along rivers, which hurt the plants and the other animals that rely on them for food and shelter. After 1995, elk numbers dropped. Wolves were part of the reason, but there were lots of other factors too that led to this change.</p>
+    </div>
     </section>
 
     <section id="foodweb">
         <h2>The Ripple Effect</h2>
+        <p>Click the button to bring the wolves back, then watch what happens to the rest of the ecosystem.</p>
         <button id="toggleBtn">Wolves: off</button>
 
         <div id="web">
@@ -43,9 +54,60 @@
             <div class="node">Songbirds nest</div>
             <div class="node">Scavengers feed</div>
         </div>
+        <div class="explain hidden" id="rippleExplain">
+            <h3>What's happening?</h3>
+            <p>Scientists call this phenomenon a trophic cascade: a change at the top of the food chain that ripples down through the ecosystem, like a row of dominos falling. The reintroduction of wolves forced the elk to change their behavior, so they avoided risky open areas where wolves could attack. As a result, plants grew back in these areas and attracted other wildlife too.</p>
+        </div>
+    </section>
+
+    <section id="sim">
+        <h2>Simulate the Park</h2>
+        <p>Adjust the number of starting wolves and the level of hunting and run to see what happens over the next 40 years.</p>
+        <div class="control">
+            <label for="wolfSlider">Starting Wolves</label>
+            <input type="range" id="wolfSlider" min="0" max="60" value="20">
+            <span id="wolfStart">20</span>
+        </div>
+
+        <div class="control">
+            <label for="huntSlider">Elk Hunting</label>
+            <input type="range" id="huntSlider" min="0" max="10" value="3">
+            <span id="huntOut">3%</span>
+        </div>
+
+        <button id="runBtn">Run 40 years</button>
+
+        <canvas id="chart" width="640" height="200"></canvas>
+        <p class="legend">
+            <span class="elkKey">- Elk</span>
+            <span class="wolfKey">- Wolves (different scale)</span>
+        </p>
+        <div class="explain hidden" id="simExplain">
+            <h3>What's happening?</h3>
+            <p>Look at your chart. You'll see a pattern where the number of wolves and elk rise and fall together. This is the result of a cycle: more elk means more food for the wolves. Because of this, the wolf population increases, so more elk get hunted. The decrease in elk means a decrease in food for the wolves, which leads to a decrease in wolf population. Over time, the two populations settle in balance. It's also important to note that this is a simplified model. In the real Yellowstone, there are other factors like bears, cougars, weather, and more that impact the wildlife populations.</p>
+        </div>
+    </section>
+
+    <section id="poll">
+        <h2>What Do You Think?</h2>
+        <p>
+            The reintroduction of wolves in Yellowstone is a popular environmental story, but scientists still argue about it. Elk numbers also fell because of other predators like bears and mountain lions and other factors like hunting, harsh winters, and droughts, so the true cause is still debated. Even today, about 30 years after the reintroduction, willows and aspens still haven't fully recovered.
+        </p>
+        <p><b>What do you think mattered most for the elk population?</b> Take some time to look into the other factors and decide for yourself! Select your choice below.</p>
+
+        <div id="choices">
+            <button class="choice">Wolves</button>
+            <button class="choice">Other predators</button>
+            <button class="choice">Human activity</button>
+            <button class="choice">Extreme weather</button>
+            <button class="choice">Other</button>
+        </div>
+
+        <p id="answer"></p>
     </section>
 
     <script src="script.js"></script>
+    <p>Web design inspired by National Park Service logo</p>
 </body>
 
 </html>

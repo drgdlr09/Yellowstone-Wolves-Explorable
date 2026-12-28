@@ -10,7 +10,7 @@ An interactive explorable about the 1995 reintroduction of gray wolves in Yellow
 - Poll: a closing poll that encourages the user to explore the other factors that led to changes in the ecosystem and decide which mattered most for the elk
 
 ## Built Using
-- HTML, CSS, and Javascript
+- HTML, CSS, and JavaScript
 - HTML Canvas for the simulation chart
 - Piskel for the banner
 - Lato font
@@ -25,9 +25,9 @@ An interactive explorable about the 1995 reintroduction of gray wolves in Yellow
 - [Yellowstone Wolf, Cougar & Elk Project Annual Report 2024 (PDF)](https://www.nps.gov/yell/learn/nature/upload/2024-WOLF-COUGAR-ELK-REPORT-for-WEB_small.pdf)
 - [Wolf Restoration — Yellowstone National Park (NPS)](https://www.nps.gov/yell/learn/nature/wolf-restoration.htm)
 
-Elk numbers are aerial winter counts of the northern herd, which undercount the true population. Wolf numbers are year-end counts for the whole park.
+Elk numbers are aerial winter counts of just the northern herd, which makes the count appear less than it actually is. Wolf numbers are year-end counts for the whole park.
 
 ## Credits and AI Disclosure
 - Color scheme inspired by National Park Service logo
 - Wolf design on banner adapted from https://www.vecteezy.com/vector-art/74420834-black-and-white-pixel-art-wolf-silhouette-wild-animal-cartoon-retro-style
-- AI assisted me with CSS styling and the simulation math. Specifically for the CSS, it helped me find appropriate hex codes for the color scheme and polished the site to make it more aesthetically pleasing
+- AI assisted me with CSS styling and the simulation math. Specifically for the CSS, it helped me find appropriate hex codes for the color scheme and polished the site to make it more aesthetically pleasing. AI was also used as a learning tool for JavaScript, and most of the code written in JavaScript was done by me.

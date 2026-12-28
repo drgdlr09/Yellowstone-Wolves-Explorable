@@ -166,7 +166,7 @@ section
 .explain h3
 {
     font-family: inherit;
-    font-weight: 500;
+    font-weight: 700;
     color: #2f4a35;
     margin: 0 0 6px;
     font-size: 17px;
@@ -202,7 +202,7 @@ body
 h1, h2
 {
     font-family: inherit;
-    font-weight: 500;
+    font-weight: 700;
     color: #2f4a35;
 }
 
@@ -232,4 +232,12 @@ button:hover
 input[type="range"]
 {
     accent-color: #2f4a35;
+}
+
+.banner
+{
+    width: 100%;
+    image-rendering: pixelated;
+    display: block;
+    margin-bottom: 16px;
 }

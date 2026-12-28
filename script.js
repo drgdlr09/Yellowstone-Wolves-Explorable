@@ -1,11 +1,22 @@
-const data = [
-    { year: 1920, elk: 6000,  wolves: 40 },
-    { year: 1930, elk: 8000,  wolves: 0 },
-    { year: 1960, elk: 13000, wolves: 0 },
-    { year: 1995, elk: 19000, wolves: 14 },
-    { year: 2005, elk: 10000, wolves: 100 },
-    { year: 2020, elk: 6000,  wolves: 95 }
-]; //swap in real values later
+const elkData = [
+    { year: 1968, count: 3172 },
+    { year: 1994, count: 19045 },
+    { year: 2005, count: 9545 },
+    { year: 2010, count: 4635 },
+    { year: 2013, count: 3915 },
+    { year: 2018, count: 7579 },
+    { year: 2019, count: 5800 },
+    { year: 2022, count: 6673 },
+    { year: 2024, count: 5597 }
+];
+
+const wolfData = [
+    { year: 1968, count: 0 },
+    { year: 1995, count: 14 },
+    { year: 2003, count: 174 },
+    { year: 2008, count: 124 },
+    { year: 2020, count: 123 }
+];
 
 const yearSlider = document.getElementById("yearSlider");
 const yearOut = document.getElementById("yearOut");
@@ -30,30 +41,33 @@ const timelineExplain = document.getElementById("timelineExplain");
 const rippleExplain = document.getElementById("rippleExplain");
 const simExplain = document.getElementById("simExplain");
 
-function updateYear() 
+function latest(list, year)
 {
-    const year = Number(yearSlider.value);
-    yearOut.textContent = year;
-
-    let point = data[0];
-    for (const d of data)
+    let point = list[0];
+    for (const d of list)
     {
         if (d.year <= year)
         {
             point = d;
         }
     }
+    return point.count;
+}
 
-    elkBar.style.width = (point.elk / 20000 * 100) + "%";
-    wolfBar.style.width = point.wolves + "%";
-    elkNum.textContent = point.elk;
-    wolfNum.textContent = point.wolves;
+function updateYear() 
+{
+    const year = Number(yearSlider.value);
+    yearOut.textContent = year;
 
-    if (year < 1926)
-    {
-        caption.textContent = "The last wolves of Yellowstone are being hunted out of the park.";
-    }
-    else if (year < 1995)
+        const elk = latest(elkData, year);
+    const wolves = latest(wolfData, year);
+
+    elkBar.style.width = (elk / 20000 * 100) + "%";
+    wolfBar.style.width = (wolves / 200 * 100) + "%";
+    elkNum.textContent = elk.toLocaleString();
+    wolfNum.textContent = wolves;
+
+    if (year < 1995)
     {
         caption.textContent = "There are no wolves in Yellowstone, leaving the elk with only a few predators. As a result, they crowd the park and overconsume plant life.";
     }
@@ -61,7 +75,7 @@ function updateYear()
     {
         caption.textContent = "After 70 years, the wolves are brought back. What happens to the elk populations?";
     }
-
+    
     if (year >= 1995)
     {
         timelineExplain.classList.remove("hidden");

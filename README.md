@@ -18,8 +18,6 @@ An interactive explorable about the 1995 reintroduction of gray wolves in Yellow
 ## Data Sources
 - [Elk — Yellowstone National Park (NPS)](https://www.nps.gov/yell/learn/nature/elk.htm)
 - [The Challenge of Understanding Northern Yellowstone Elk Dynamics after Wolf Reintroduction — Yellowstone Science 24(1)](https://www.nps.gov/yell/learn/ys-24-1-the-challenge-of-understanding-northern-yellowstone-elk-dynamics-after-wolf-reintroduction.htm)
-- [2019 Late Winter Survey of Northern Yellowstone Elk (NPS)](https://www.nps.gov/yell/learn/news/2019-late-winter-survey-of-northern-yellowstone-elk.htm)
-- [Northern Yellowstone Elk Herd Growing in Numbers — National Parks Traveler (2018)](https://nationalparkstraveler.org/node/16438)
 - [Yellowstone Wolf Project Annual Report 2002 (PDF)](https://www.nps.gov/yell/learn/nature/upload/wolfrpt02.pdf)
 - [Yellowstone Wolf Project Annual Report 2020 (PDF)](https://www.nps.gov/yell/learn/nature/upload/FINAL-FOR-APPROVAL-WOLF-REPORT-2020_508R.pdf)
 - [Yellowstone Forever](https://www.yellowstone.org/wolf-project/)

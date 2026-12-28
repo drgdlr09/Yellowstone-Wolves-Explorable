@@ -23,9 +23,11 @@ An interactive explorable about the 1995 reintroduction of gray wolves in Yellow
 - [Yellowstone Forever](https://www.yellowstone.org/wolf-project/)
 - [Wolf Ecology - Yellowstone National Park (NPS)](https://www.nps.gov/yell/learn/nature/wolf.htm)
 
-Elk numbers are aerial winter counts of just the northern herd, which makes the count appear less than it actually is. Wolf numbers are year-end counts for the whole park.
+Elk numbers are aerial winter counts of just the northern herd, which makes the count appear less than it actually is. Wolf numbers are year-end counts for the whole park. 
+
+Data was acquired from copies of other NPS reports, but these do not have accessible links.
 
 ## Credits and AI Disclosure
 - Color scheme inspired by National Park Service logo
 - Wolf design on banner adapted from https://www.vecteezy.com/vector-art/74420834-black-and-white-pixel-art-wolf-silhouette-wild-animal-cartoon-retro-style
-- AI assisted me with CSS styling and the simulation math. Specifically for the CSS, it helped me find appropriate hex codes for the color scheme and polished the site to make it more aesthetically pleasing. AI was also used as a learning tool for JavaScript, and most of the code written in JavaScript was done by me. FORGOT TO MENTION IN SUBMISSION: AI also helped find sources for research.
+- AI assisted me with CSS styling and the simulation math. Specifically for the CSS, it helped me find appropriate hex codes for the color scheme and polished the site to make it more aesthetically pleasing. AI was also used as a learning tool for JavaScript, and most of the code written in JavaScript was done by me. Added after submission: AI also helped find sources for research.
